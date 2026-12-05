@@ -1,0 +1,21 @@
+{
+  "lateral_mps2": 16.97971,
+  "brake_mps2": 12.25762,
+  "lookahead_seconds": 0.42961,
+  "steering_gain": 2.75253,
+  "apex_offset_m": 0.41179,
+  "max_speed_mps": 69.64299,
+  "sector_offsets_m": [],
+  "sector_grip_scales": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    0.99669
+  ],
+  "brake_preview_seconds": 0.20593,
+  "speed_feedback_gain": 2.91869
+}

@@ -1,0 +1,952 @@
+{
+  "previous_handoff_nominal_seconds": 386.5,
+  "total_candidate_evaluations": 1040,
+  "total_rollouts": 3702,
+  "cases": [
+    {
+      "scenario": {
+        "name": "nominal",
+        "grip": 23,
+        "brake": 17.5,
+        "acceleration_scale": 1.0,
+        "steering_scale": 1.0,
+        "half_width": 3.7,
+        "steering_lag": 0.085,
+        "start_offset": 0.0,
+        "start_heading": 0.0,
+        "pinch_m": 0.3
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 382.7,
+        "lap_times": [
+          130.8,
+          125.95,
+          125.95
+        ],
+        "progress_m": 16851.85,
+        "max_offset_m": 1.289,
+        "max_speed_kmh": 249.99,
+        "min_clearance_m": 0.736
+      }
+    },
+    {
+      "scenario": {
+        "name": "weak_grip",
+        "grip": 18,
+        "brake": 15.5,
+        "acceleration_scale": 1.07,
+        "steering_scale": 0.92,
+        "half_width": 3.6,
+        "steering_lag": 0.11,
+        "start_offset": 0.25,
+        "start_heading": 0.035,
+        "pinch_m": 0.35
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 377.3,
+        "lap_times": [
+          128.9,
+          124.2,
+          124.2
+        ],
+        "progress_m": 16850.91,
+        "max_offset_m": 0.949,
+        "max_speed_kmh": 250.04,
+        "min_clearance_m": 0.96
+      }
+    },
+    {
+      "scenario": {
+        "name": "strong_steering",
+        "grip": 26,
+        "brake": 19,
+        "acceleration_scale": 1.1,
+        "steering_scale": 1.14,
+        "half_width": 3.7,
+        "steering_lag": 0.06,
+        "start_offset": -0.3,
+        "start_heading": -0.04,
+        "pinch_m": 0.35
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 376.35,
+        "lap_times": [
+          128.5,
+          123.9,
+          123.95
+        ],
+        "progress_m": 16851.81,
+        "max_offset_m": 1.472,
+        "max_speed_kmh": 250.06,
+        "min_clearance_m": 0.532
+      }
+    },
+    {
+      "scenario": {
+        "name": "slow_steering",
+        "grip": 21,
+        "brake": 17,
+        "acceleration_scale": 0.94,
+        "steering_scale": 0.83,
+        "half_width": 3.6,
+        "steering_lag": 0.13,
+        "start_offset": -0.25,
+        "start_heading": 0.05,
+        "pinch_m": 0.35
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 387.5,
+        "lap_times": [
+          132.55,
+          127.5,
+          127.45
+        ],
+        "progress_m": 16851.46,
+        "max_offset_m": 1.131,
+        "max_speed_kmh": 249.94,
+        "min_clearance_m": 0.797
+      }
+    },
+    {
+      "scenario": {
+        "name": "low_grip_high_power",
+        "grip": 17,
+        "brake": 15,
+        "acceleration_scale": 1.15,
+        "steering_scale": 1.03,
+        "half_width": 3.6,
+        "steering_lag": 0.1,
+        "start_offset": 0.4,
+        "start_heading": 0.055,
+        "pinch_m": 0.55
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 372.15,
+        "lap_times": [
+          127.0,
+          122.6,
+          122.55
+        ],
+        "progress_m": 16851.62,
+        "max_offset_m": 1.529,
+        "max_speed_kmh": 250.09,
+        "min_clearance_m": 0.011
+      }
+    },
+    {
+      "scenario": {
+        "name": "slower_actuation",
+        "grip": 19,
+        "brake": 16,
+        "acceleration_scale": 1.12,
+        "steering_scale": 0.87,
+        "half_width": 3.5,
+        "steering_lag": 0.15,
+        "start_offset": 0.3,
+        "start_heading": -0.05,
+        "pinch_m": 0.45
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 374.95,
+        "lap_times": [
+          128.05,
+          123.45,
+          123.45
+        ],
+        "progress_m": 16850.68,
+        "max_offset_m": 1.051,
+        "max_speed_kmh": 250.07,
+        "min_clearance_m": 0.819
+      }
+    },
+    {
+      "scenario": {
+        "name": "sharp_steering",
+        "grip": 27,
+        "brake": 19,
+        "acceleration_scale": 1.06,
+        "steering_scale": 1.18,
+        "half_width": 3.5,
+        "steering_lag": 0.065,
+        "start_offset": -0.35,
+        "start_heading": 0.03,
+        "pinch_m": 0.4
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 378.8,
+        "lap_times": [
+          129.4,
+          124.7,
+          124.7
+        ],
+        "progress_m": 16850.82,
+        "max_offset_m": 1.507,
+        "max_speed_kmh": 250.03,
+        "min_clearance_m": 0.25
+      }
+    },
+    {
+      "scenario": {
+        "name": "low_power_high_grip",
+        "grip": 25,
+        "brake": 17,
+        "acceleration_scale": 0.9,
+        "steering_scale": 0.89,
+        "half_width": 3.45,
+        "steering_lag": 0.12,
+        "start_offset": -0.3,
+        "start_heading": -0.06,
+        "pinch_m": 0.4
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 390.35,
+        "lap_times": [
+          133.65,
+          128.35,
+          128.35
+        ],
+        "progress_m": 16851.33,
+        "max_offset_m": 1.225,
+        "max_speed_kmh": 249.91,
+        "min_clearance_m": 0.493
+      }
+    },
+    {
+      "scenario": {
+        "name": "grip_loss_and_lag",
+        "grip": 18,
+        "brake": 15,
+        "acceleration_scale": 1.1,
+        "steering_scale": 0.92,
+        "half_width": 3.5,
+        "steering_lag": 0.14,
+        "start_offset": -0.3,
+        "start_heading": -0.055,
+        "pinch_m": 0.5
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 375.65,
+        "lap_times": [
+          128.3,
+          123.7,
+          123.65
+        ],
+        "progress_m": 16851.05,
+        "max_offset_m": 1.053,
+        "max_speed_kmh": 250.06,
+        "min_clearance_m": 0.782
+      }
+    },
+    {
+      "scenario": {
+        "name": "high_response_tight_track",
+        "grip": 25,
+        "brake": 17,
+        "acceleration_scale": 1.13,
+        "steering_scale": 1.12,
+        "half_width": 3.45,
+        "steering_lag": 0.08,
+        "start_offset": 0.3,
+        "start_heading": 0.05,
+        "pinch_m": 0.4
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.9,
+        "lap_times": [
+          127.6,
+          123.15,
+          123.15
+        ],
+        "progress_m": 16851.25,
+        "max_offset_m": 1.464,
+        "max_speed_kmh": 250.08,
+        "min_clearance_m": 0.213
+      }
+    },
+    {
+      "scenario": {
+        "name": "low_authority_and_drag",
+        "grip": 20,
+        "brake": 15.5,
+        "acceleration_scale": 0.85,
+        "steering_scale": 0.83,
+        "half_width": 3.5,
+        "steering_lag": 0.14,
+        "start_offset": -0.4,
+        "start_heading": 0.06,
+        "pinch_m": 0.45
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 394.45,
+        "lap_times": [
+          135.15,
+          129.65,
+          129.65
+        ],
+        "progress_m": 16851.36,
+        "max_offset_m": 1.105,
+        "max_speed_kmh": 249.87,
+        "min_clearance_m": 0.647
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_1",
+        "grip": 19.19282343209299,
+        "brake": 15.26063456427665,
+        "acceleration_scale": 1.1183856363542057,
+        "steering_scale": 1.0822074267192578,
+        "half_width": 3.516335736964483,
+        "steering_lag": 0.08184889164527066,
+        "start_offset": -0.07474158931695918,
+        "start_heading": 0.0029681784818540225,
+        "pinch_m": 0.3497666372155717
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.8,
+        "lap_times": [
+          127.6,
+          123.1,
+          123.1
+        ],
+        "progress_m": 16851.2,
+        "max_offset_m": 1.267,
+        "max_speed_kmh": 250.07,
+        "min_clearance_m": 0.519
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_2",
+        "grip": 22.38665207370553,
+        "brake": 15.619282610317693,
+        "acceleration_scale": 1.037847834741103,
+        "steering_scale": 1.0773978937417976,
+        "half_width": 3.6294082150289944,
+        "steering_lag": 0.06768093683326909,
+        "start_offset": -0.04753789290483717,
+        "start_heading": 0.057788522673419225,
+        "pinch_m": 0.3639396348599441
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 379.15,
+        "lap_times": [
+          129.55,
+          124.8,
+          124.8
+        ],
+        "progress_m": 16851.86,
+        "max_offset_m": 1.353,
+        "max_speed_kmh": 250.02,
+        "min_clearance_m": 0.535
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_3",
+        "grip": 25.473934514199584,
+        "brake": 16.98851760369076,
+        "acceleration_scale": 0.8785168530147002,
+        "steering_scale": 0.976149099776502,
+        "half_width": 3.5594217616251957,
+        "steering_lag": 0.13570982323205957,
+        "start_offset": -0.1323478989153771,
+        "start_heading": -0.014539363301107147,
+        "pinch_m": 0.43713277362351766
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 392.2,
+        "lap_times": [
+          134.3,
+          128.95,
+          128.95
+        ],
+        "progress_m": 16851.44,
+        "max_offset_m": 1.389,
+        "max_speed_kmh": 249.89,
+        "min_clearance_m": 0.414
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_4",
+        "grip": 23.142030926633673,
+        "brake": 18.062600095495714,
+        "acceleration_scale": 0.9062720281407463,
+        "steering_scale": 1.0201797451920491,
+        "half_width": 3.718055074676588,
+        "steering_lag": 0.10050155299028224,
+        "start_offset": -0.3984017175691286,
+        "start_heading": -0.05656269868064576,
+        "pinch_m": 0.4458775294652169
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 390.0,
+        "lap_times": [
+          133.5,
+          128.25,
+          128.25
+        ],
+        "progress_m": 16850.77,
+        "max_offset_m": 1.326,
+        "max_speed_kmh": 249.92,
+        "min_clearance_m": 0.569
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_5",
+        "grip": 18.896676495427304,
+        "brake": 16.954053727654,
+        "acceleration_scale": 1.144000352787851,
+        "steering_scale": 1.1131781015332118,
+        "half_width": 3.682925078208125,
+        "steering_lag": 0.12705897912402392,
+        "start_offset": 0.12970536990896805,
+        "start_heading": -0.021070089365206844,
+        "pinch_m": 0.41834643390425874
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.35,
+        "lap_times": [
+          127.4,
+          123.0,
+          122.95
+        ],
+        "progress_m": 16851.57,
+        "max_offset_m": 1.378,
+        "max_speed_kmh": 250.09,
+        "min_clearance_m": 0.532
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_6",
+        "grip": 20.58015922373702,
+        "brake": 16.894734156331314,
+        "acceleration_scale": 1.1329151994440905,
+        "steering_scale": 1.008548532159203,
+        "half_width": 3.6651815674118677,
+        "steering_lag": 0.10810335207197436,
+        "start_offset": 0.264022893482261,
+        "start_heading": -0.000647190705235272,
+        "pinch_m": 0.35354698978960186
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 374.05,
+        "lap_times": [
+          127.65,
+          123.2,
+          123.2
+        ],
+        "progress_m": 16851.64,
+        "max_offset_m": 1.238,
+        "max_speed_kmh": 250.08,
+        "min_clearance_m": 0.703
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_7",
+        "grip": 25.090285081827563,
+        "brake": 15.960313526573822,
+        "acceleration_scale": 0.9919394146689687,
+        "steering_scale": 0.8993851942311739,
+        "half_width": 3.574182056148372,
+        "steering_lag": 0.11908199552193763,
+        "start_offset": -0.171652221613701,
+        "start_heading": -0.0272520005193792,
+        "pinch_m": 0.3846983394104297
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 382.85,
+        "lap_times": [
+          130.9,
+          125.95,
+          126.0
+        ],
+        "progress_m": 16851.46,
+        "max_offset_m": 1.241,
+        "max_speed_kmh": 249.98,
+        "min_clearance_m": 0.621
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_8",
+        "grip": 21.89947152492883,
+        "brake": 16.065988243200447,
+        "acceleration_scale": 1.1181434062815914,
+        "steering_scale": 0.8633449125902628,
+        "half_width": 3.6151440885993544,
+        "steering_lag": 0.06616643659887922,
+        "start_offset": -0.3482590832387672,
+        "start_heading": -0.0440391624301269,
+        "pinch_m": 0.38217770371489435
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 374.6,
+        "lap_times": [
+          127.9,
+          123.35,
+          123.35
+        ],
+        "progress_m": 16851.55,
+        "max_offset_m": 1.102,
+        "max_speed_kmh": 250.07,
+        "min_clearance_m": 0.757
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_9",
+        "grip": 17.421774949166082,
+        "brake": 16.955668208554467,
+        "acceleration_scale": 1.1425832147323836,
+        "steering_scale": 1.1216051603576236,
+        "half_width": 3.5598751194838387,
+        "steering_lag": 0.06836528535319676,
+        "start_offset": -0.3434737691709459,
+        "start_heading": -0.05068786278834199,
+        "pinch_m": 0.4461075320909142
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.55,
+        "lap_times": [
+          127.45,
+          123.05,
+          123.05
+        ],
+        "progress_m": 16851.8,
+        "max_offset_m": 1.271,
+        "max_speed_kmh": 250.09,
+        "min_clearance_m": 0.434
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_10",
+        "grip": 21.857038962356068,
+        "brake": 15.970208956626728,
+        "acceleration_scale": 0.8717827965804211,
+        "steering_scale": 1.1203552647693382,
+        "half_width": 3.530018561414383,
+        "steering_lag": 0.13181489029517748,
+        "start_offset": -0.22547865791118699,
+        "start_heading": 0.05753628567754365,
+        "pinch_m": 0.46274315264633914
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 392.25,
+        "lap_times": [
+          134.35,
+          128.95,
+          128.95
+        ],
+        "progress_m": 16851.25,
+        "max_offset_m": 1.375,
+        "max_speed_kmh": 249.89,
+        "min_clearance_m": 0.335
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_11",
+        "grip": 20.71945164755717,
+        "brake": 17.86996452927876,
+        "acceleration_scale": 1.0442814797993083,
+        "steering_scale": 0.9867745513443831,
+        "half_width": 3.4713462073782777,
+        "steering_lag": 0.06711840915946495,
+        "start_offset": 0.19656322055447184,
+        "start_heading": 0.035770980962838844,
+        "pinch_m": 0.4906496388732218
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 379.8,
+        "lap_times": [
+          129.75,
+          125.05,
+          125.0
+        ],
+        "progress_m": 16851.06,
+        "max_offset_m": 1.192,
+        "max_speed_kmh": 250.02,
+        "min_clearance_m": 0.385
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_12",
+        "grip": 18.324600339726985,
+        "brake": 16.30792517449688,
+        "acceleration_scale": 0.8969587652080279,
+        "steering_scale": 1.0906018891789917,
+        "half_width": 3.510333622790916,
+        "steering_lag": 0.08445501354927006,
+        "start_offset": -0.21623968707876973,
+        "start_heading": 0.053732860673011015,
+        "pinch_m": 0.4395508228135274
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 390.05,
+        "lap_times": [
+          133.55,
+          128.25,
+          128.25
+        ],
+        "progress_m": 16850.91,
+        "max_offset_m": 1.264,
+        "max_speed_kmh": 249.91,
+        "min_clearance_m": 0.415
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_13",
+        "grip": 24.278125855326458,
+        "brake": 18.822461667677857,
+        "acceleration_scale": 1.0134652933884383,
+        "steering_scale": 0.9989266339645261,
+        "half_width": 3.6229674391279323,
+        "steering_lag": 0.12240562178657287,
+        "start_offset": -0.09943509124188826,
+        "start_heading": 0.018942846377222152,
+        "pinch_m": 0.495683917909127
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 382.35,
+        "lap_times": [
+          130.65,
+          125.85,
+          125.85
+        ],
+        "progress_m": 16851.55,
+        "max_offset_m": 1.35,
+        "max_speed_kmh": 250.0,
+        "min_clearance_m": 0.42
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_14",
+        "grip": 22.601527908932784,
+        "brake": 16.279170189242098,
+        "acceleration_scale": 1.0577493129615017,
+        "steering_scale": 0.8810214136912294,
+        "half_width": 3.515849912649039,
+        "steering_lag": 0.1393547962058926,
+        "start_offset": 0.29948521447538895,
+        "start_heading": -0.034817831927567336,
+        "pinch_m": 0.33222475298617105
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 378.75,
+        "lap_times": [
+          129.4,
+          124.7,
+          124.65
+        ],
+        "progress_m": 16850.68,
+        "max_offset_m": 1.2,
+        "max_speed_kmh": 250.03,
+        "min_clearance_m": 0.682
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_15",
+        "grip": 17.55574699197709,
+        "brake": 16.773193979590204,
+        "acceleration_scale": 1.1435537831954137,
+        "steering_scale": 0.8631373033630579,
+        "half_width": 3.4955577647960996,
+        "steering_lag": 0.07738788504367237,
+        "start_offset": 0.3296061284016202,
+        "start_heading": 0.03743800899969915,
+        "pinch_m": 0.3695440507881192
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.8,
+        "lap_times": [
+          127.6,
+          123.1,
+          123.1
+        ],
+        "progress_m": 16851.65,
+        "max_offset_m": 0.946,
+        "max_speed_kmh": 250.09,
+        "min_clearance_m": 0.88
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_16",
+        "grip": 21.043913518353932,
+        "brake": 16.33053658012334,
+        "acceleration_scale": 1.1474763308198883,
+        "steering_scale": 0.9899073184737632,
+        "half_width": 3.4752149075534753,
+        "steering_lag": 0.08625882351266835,
+        "start_offset": 0.12958982397250365,
+        "start_heading": -0.008868290212906648,
+        "pinch_m": 0.4411810562421083
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 372.9,
+        "lap_times": [
+          127.25,
+          122.8,
+          122.85
+        ],
+        "progress_m": 16851.66,
+        "max_offset_m": 1.196,
+        "max_speed_kmh": 250.09,
+        "min_clearance_m": 0.449
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_17",
+        "grip": 22.74534571060525,
+        "brake": 15.951364155450644,
+        "acceleration_scale": 1.1243833822628484,
+        "steering_scale": 1.0059822227976023,
+        "half_width": 3.6221142245510487,
+        "steering_lag": 0.07618921103587595,
+        "start_offset": 0.36952114126411684,
+        "start_heading": 0.039170357911544815,
+        "pinch_m": 0.4329904275930572
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.95,
+        "lap_times": [
+          127.65,
+          123.15,
+          123.15
+        ],
+        "progress_m": 16851.22,
+        "max_offset_m": 1.282,
+        "max_speed_kmh": 250.08,
+        "min_clearance_m": 0.53
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_18",
+        "grip": 21.460358114965572,
+        "brake": 16.948763297999488,
+        "acceleration_scale": 1.0540783145019414,
+        "steering_scale": 0.8694581539970878,
+        "half_width": 3.5359805277777725,
+        "steering_lag": 0.13101298636588482,
+        "start_offset": -0.08609019225174297,
+        "start_heading": -0.05636097958939869,
+        "pinch_m": 0.3934188711059489
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 379.3,
+        "lap_times": [
+          129.55,
+          124.9,
+          124.85
+        ],
+        "progress_m": 16851.85,
+        "max_offset_m": 1.184,
+        "max_speed_kmh": 250.03,
+        "min_clearance_m": 0.701
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_19",
+        "grip": 22.44435314928113,
+        "brake": 17.540673397533993,
+        "acceleration_scale": 0.93355043339341,
+        "steering_scale": 1.057626611989839,
+        "half_width": 3.6184657605966177,
+        "steering_lag": 0.11626173537084818,
+        "start_offset": -0.2551179291989811,
+        "start_heading": -0.04687803450935895,
+        "pinch_m": 0.4943423211697061
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 387.75,
+        "lap_times": [
+          132.65,
+          127.55,
+          127.55
+        ],
+        "progress_m": 16850.97,
+        "max_offset_m": 1.356,
+        "max_speed_kmh": 249.94,
+        "min_clearance_m": 0.425
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_20",
+        "grip": 22.20563064290367,
+        "brake": 18.390257587423196,
+        "acceleration_scale": 1.0427144135900648,
+        "steering_scale": 0.9892185365332528,
+        "half_width": 3.689991113829526,
+        "steering_lag": 0.0793532793994113,
+        "start_offset": 0.3850701594877133,
+        "start_heading": 0.03549969733928438,
+        "pinch_m": 0.44891571779658146
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 380.05,
+        "lap_times": [
+          129.85,
+          125.1,
+          125.1
+        ],
+        "progress_m": 16851.03,
+        "max_offset_m": 1.247,
+        "max_speed_kmh": 250.02,
+        "min_clearance_m": 0.658
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_21",
+        "grip": 19.50726977380087,
+        "brake": 16.25477628700982,
+        "acceleration_scale": 0.9355246294701907,
+        "steering_scale": 1.0995689272029778,
+        "half_width": 3.463489845689215,
+        "steering_lag": 0.09846355933517523,
+        "start_offset": 0.3789385715906116,
+        "start_heading": -0.04937417079997307,
+        "pinch_m": 0.3088429975276267
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 386.9,
+        "lap_times": [
+          132.4,
+          127.25,
+          127.25
+        ],
+        "progress_m": 16850.67,
+        "max_offset_m": 1.222,
+        "max_speed_kmh": 249.94,
+        "min_clearance_m": 0.523
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_22",
+        "grip": 19.322444546595257,
+        "brake": 15.319238927097256,
+        "acceleration_scale": 1.1264496383509723,
+        "steering_scale": 0.9745107663085165,
+        "half_width": 3.746034616363631,
+        "steering_lag": 0.06593393788901503,
+        "start_offset": 0.3218725226905921,
+        "start_heading": 0.038161186609010134,
+        "pinch_m": 0.4161311814957965
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 373.6,
+        "lap_times": [
+          127.55,
+          123.0,
+          123.05
+        ],
+        "progress_m": 16851.07,
+        "max_offset_m": 1.189,
+        "max_speed_kmh": 250.08,
+        "min_clearance_m": 0.768
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_23",
+        "grip": 18.405236552879813,
+        "brake": 18.71192607633117,
+        "acceleration_scale": 0.9447545497783907,
+        "steering_scale": 0.9602688739657665,
+        "half_width": 3.7040872347314795,
+        "steering_lag": 0.07949024386309894,
+        "start_offset": 0.029308092337325054,
+        "start_heading": -0.03229514778154245,
+        "pinch_m": 0.4128846904276021
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 387.45,
+        "lap_times": [
+          132.55,
+          127.45,
+          127.45
+        ],
+        "progress_m": 16851.66,
+        "max_offset_m": 1.155,
+        "max_speed_kmh": 249.95,
+        "min_clearance_m": 0.756
+      }
+    },
+    {
+      "scenario": {
+        "name": "perturbation_24",
+        "grip": 19.005162436402657,
+        "brake": 17.93363601244767,
+        "acceleration_scale": 1.1423655699809774,
+        "steering_scale": 1.0784782075464892,
+        "half_width": 3.6647151688262585,
+        "steering_lag": 0.13913852251360453,
+        "start_offset": -0.30158434670720446,
+        "start_heading": -0.03257140710286381,
+        "pinch_m": 0.31280951982747657
+      },
+      "result": {
+        "status": "finished",
+        "seconds": 374.15,
+        "lap_times": [
+          127.7,
+          123.25,
+          123.2
+        ],
+        "progress_m": 16850.69,
+        "max_offset_m": 1.374,
+        "max_speed_kmh": 250.09,
+        "min_clearance_m": 0.61
+      }
+    }
+  ]
+}
