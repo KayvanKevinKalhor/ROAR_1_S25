@@ -1,6 +1,5 @@
 import numpy as np
 import os
-import csv
 import math
 from collections import deque
 from typing import List, Tuple
@@ -34,7 +33,7 @@ class ThrottleController:
 
     def __init__(self):
         self.max_radius = 10000
-        self.max_speed = 1675
+        self.max_speed = 1600
         self.intended_distance_increment = [15] * 13
         self.dist_index = [0, 1, 2, 3, 4, 5, 6, 7, 8]
         self.intended_target_distance = [0, 30, 60, 90, 120, 140, 170]
@@ -50,7 +49,7 @@ class ThrottleController:
         self.prev_locations = deque(maxlen=20)
         self.current_location_idx = 0
         self.location_and_radius = self.load_location_and_radius_data(
-            f"{os.path.dirname(__file__)}\\waypoints\\location_with_radius")
+            os.path.join(os.path.dirname(__file__), "waypoints", "location_with_radius"))
 
 
     # def __del__(self):
@@ -377,7 +376,7 @@ class ThrottleController:
         """
         Returns a throttle value to maintain the current speed
         """
-        throttle = 0.75 + current_speed / 500
+        throttle = 0.75 + current_speed / 200
         return throttle
 
     def speed_for_turn(
@@ -498,21 +497,21 @@ class ThrottleController:
             float: The maximum speed the car can go around the corner at
         """
 
-        mu = 2.75
+        mu = 2.9 if current_section == 1 else 2.75
 
         if radius >= self.max_radius:
             return self.max_speed
 
         if current_section == 2:
-            mu = 3.35
-        if current_section == 3:
             mu = 3.3
+        if current_section == 3:
+            mu = 3.1
         if current_section == 4:
-            mu = 2.85
+            mu = 3.0
         if current_section == 6:
             mu = 3.3
         if current_section == 9:
-            mu = 2.1
+            mu = 2.2
 
         target_speed = math.sqrt(mu * 9.81 * radius) * 3.6
 
@@ -666,13 +665,4 @@ class ThrottleController:
 
 
     def load_location_and_radius_data(self, file_path):
-        data = []
-        with open(file_path, 'r') as file:
-            csv_reader = csv.reader(file)
-            for row in csv_reader:
-                try:
-                    numpy_array = np.array([float(x) for x in row])
-                except ValueError:
-                    numpy_array = np.array(row)
-                data.append(numpy_array)
-        return data
+        return np.loadtxt(file_path, delimiter=",", dtype=np.float64, ndmin=2)

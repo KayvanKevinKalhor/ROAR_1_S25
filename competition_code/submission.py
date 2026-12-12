@@ -19,9 +19,10 @@ import atexit
 
 # from scipy.interpolate import interp1d
 
-useDebug = False
+useDebug = True
 useDebugPrinting = False
-profileStartup = False
+profileStartup = True
+useSectionStats = False
 debugData = {}
 dbg_carLocations = []
 dbg_wpsToFollow = []
@@ -136,6 +137,7 @@ class RoarCompetitionSolution:
         occupancy_map_sensor: roar_py_interface.RoarPyOccupancyMapSensor = None,
         collision_sensor: roar_py_interface.RoarPyCollisionSensor = None,
     ) -> None:
+        startup_time = time.perf_counter()
         self.maneuverable_waypoints = maneuverable_waypoints
         self.vehicle = vehicle
         self.camera_sensor = camera_sensor
@@ -159,6 +161,7 @@ class RoarCompetitionSolution:
         self.waypoint_line = None
         self.previous_brake = False
         self.s3_mult = 1
+        profile_time("solution constructed", startup_time)
 
     async def initialize(self) -> None:
         startup_time = time.perf_counter()
@@ -174,7 +177,7 @@ class RoarCompetitionSolution:
         )
         startup_time = profile_time("waypoints loaded", startup_time)
 
-        if useDebug:
+        if useSectionStats:
             self.section_stats = SectionStats(
                 self.maneuverable_waypoints, self.location_sensor, self.velocity_sensor)
             startup_time = profile_time("section stats initialized", startup_time)
@@ -382,6 +385,11 @@ loc: ({vehicle_location[0]:.2f}, {vehicle_location[1]:.2f}) wp({wpl[0]:.1f}, {wp
             debugData[self.num_ticks]["brake"] = round(float(control["brake"]), 3)
             debugData[self.num_ticks]["steer"] = round(float(control["steer"]), 10)
             debugData[self.num_ticks]["speed"] = round(current_speed_kmh, 3)
+            debugData[self.num_ticks]["section"] = int(self.current_section)
+            debugData[self.num_ticks]["speed_kmh"] = round(float(current_speed_kmh), 3)
+            debugData[self.num_ticks]["target_speed_kmh"] = round(float(speed_data.target_speed_at_distance), 3)
+            debugData[self.num_ticks]["recommended_speed_kmh"] = round(float(speed_data.recommended_speed_now), 3)
+            debugData[self.num_ticks]["radius_m"] = round(float(speed_data.r), 3)
             debugData[self.num_ticks]["lap"] = self.lapNum
 
 #             if useDebugPrinting and self.num_ticks % 5 == 0:
